@@ -1,10 +1,10 @@
 **OK Zimbabwe Mobile Application**
 
-![](images/logo/ok-2.png)
+![](images/logo/logo.png)
 
 # Dashboard
 
-![](images/screenshots/dashboard_tiles.png)
+![](images/screenshots/dashboard.png)
 
 This is the main page after a successful log in, it consists of multiple menu links as well as tiles which display the name of a related report as well as its total amount of records.
 
@@ -19,7 +19,7 @@ This is the main page after a successful log in, it consists of multiple menu li
 A list of menu items which offer user specific functions.
 * Change Password : Will open a change password dialog
 
-![](images/screenshots/dialogs/change_password.png)
+![](images/dialogs/confirm_reset_password.png)
 
 * Log Off
 
@@ -30,14 +30,13 @@ A list of menu items which offer user specific functions.
   - [Devices](Devices)  
   - [Operators](Device-Operators) 
   - [Products](Products)
-  - [Stock Takes](Stock-Takes)
-  - [Stock Valuations](Stock-Valuations)
+  - [Loading](Loading)
 
 ###  Configuration
 * A list of settings files.
   - Device Config
 
-![](images/screenshots/dialogs/device_config.png)
+![](images/dialogs/device_config.png)
 
 These settings will be migrated to the devices on valid log in.
 * Ensure the "Web Service Base URL" set on this matches the one belonging to the server, or device wont be able to connect
@@ -55,7 +54,7 @@ These settings will be migrated to the devices on valid log in.
 
 # Tiles
 
-![](images/screenshots/tiles.png)
+![](images/screenshots/dashboard.png)
 
 *  Users           : The current users which can log into the website
 *  User Actions    : The list of actions performed on the website by an authorized user.
@@ -64,7 +63,8 @@ These settings will be migrated to the devices on valid log in.
 *  Device Error    : The list of errors that came from the mobile application.
 *  Server Error    : The list of errors that came from the server.
 *  Device Actions  : The list of actions performed on the device.
-*  Stock Takes     : The list of stock takes performed and ready to be completed on the device.
+*  Products        : The list of products available on the system
+*  Loading         : The List of load validation assignments on the sytem.
 
 
 # Header Links 
