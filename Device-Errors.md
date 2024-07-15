@@ -23,7 +23,7 @@ This screen displays the lists of device errors
 
 This dialog will display the details for the selected device error.
 
-![](images/screenshots/dialogs/device_error_view.png)
+![](images/dialogs/device_error_view.png)
 
 **Device Error Details**
 * Date Created
@@ -61,7 +61,7 @@ This dialog will display the details for the selected device error.
 
 This button will prompt the delete device dialog:
 
-![](images/screenshots/dialogs/delete_deverror_dialog.png)
+![](images/dialogs/delete_deverror_dialog.png)
 
 The dialog will display the date of the device error you are deleting.
 
