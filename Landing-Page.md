@@ -1,4 +1,4 @@
-![](images/logo/ok-2.png)
+![](images/logo/logo.png)
 
 This is the initial screen that the user is presented with, the main menu provides several options to the user.
 This page will consist of the following options:
