@@ -1,10 +1,10 @@
-![](images/logo/ok-2.png)
+![](images/logo/logo.png)
 
 ## List (Data)
 
 This screen displays the lists of server errors
 
-![](images/screenshots/tables/server_errors.png)
+![](images/screenshots/server_errors.png)
 
 **Displayed Details**
 * Error: The recorded error message.
@@ -21,7 +21,7 @@ This screen displays the lists of server errors
 
 This dialog will display the details for the selected server error.
 
-![](images/screenshots/dialogs/server_error_view.png)
+![](images/dialogs/server_error_view.png)
 
 **Device Error Details**
 * Date Created
@@ -49,7 +49,7 @@ This dialog will display the details for the selected server error.
 
 This button will prompt the delete device dialog:
 
-![](images/screenshots/dialogs/delete_serror_dialog.png)
+![](images/dialogs/delete_serror_dialog.png)
 
 The dialog will display the date of the device error you are deleting.
 
