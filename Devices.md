@@ -1,10 +1,10 @@
-![](images/logo/ok-2.png)
+![](images/logo/logo.png)
 
 ## List (Data)
 
 This screen displays the lists of devices registered on the system.
 
-![](images/screenshots/tables/devices.png)
+![](images/screenshots/devices.png)
 
 **Displayed Details**
 * Phone : The cell number belonging to the device
@@ -38,7 +38,7 @@ These are the buttons which appear after you select a record (operator).
 
 This dialog will display the current details for a registered device operator.
 
-![](images/screenshots/dialogs/device_edit.png)
+![](images/dialogs/device_edit.png)
 
 **Device Details**
 * Phone Number : The cell number belonging to the device
@@ -72,7 +72,7 @@ This dialog will display the current details for a registered device operator.
 
 This button will prompt the delete device dialog:
 
-![](images/screenshots/dialogs/delete_device_dialog.png)
+![](images/dialogs/delete_device_dialog.png)
 
 The dialog will display the identifier of the device you are deleting.
 
