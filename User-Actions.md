@@ -1,10 +1,10 @@
-![](images/logo/ok-2.png)
+![](images/logo/logo.png)
 
 ## List (Data)
 
 This screen displays the lists of user actions
 
-![](images/screenshots/tables/user_actions.png)
+![](images/screenshots/user_actions.png)
 
 **Displayed Details**
 * Function : The action performed.
