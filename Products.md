@@ -1,10 +1,10 @@
-![](images/logo/ok-2.png)
+![](images/logo/logo.png)
 
 ## List (Data)
 
 This screen displays the lists of products acquired from the WMS which will be used on the device for barcode validation and details request
 
-![](images/screenshots/tables/products.png)
+![](images/screenshots/products.png)
 
 **Displayed Details**
 * Barcode
@@ -53,7 +53,7 @@ This dialog will display the current details for a registered product.
 
 This button will prompt the delete product:
 
-![](images/screenshots/dialogs/delete_products_dialog.png)
+![](images/dialogs/delete_products_dialog.png)
 
 The dialog will display the barcode of the product you are deleting.
 
