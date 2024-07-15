@@ -1,10 +1,10 @@
-![](images/logo/ok-2.png)
+![](images/logo/logo.png)
 
 ## List (Data)
 
 This screen displays the lists of device actions
 
-![](images/screenshots/tables/device_actions.png)
+![](images/screenshots/device_actions.png)
 
 **Displayed Details**
 * S/N : The serial number of the device the action belongs to.
@@ -28,7 +28,7 @@ These are the buttons which appear after you select a record (device action).
 
 This button will prompt the delete device action dialog:
 
-![](images/screenshots/dialogs/delete_devaction_dialog.png)
+![](images/dialogs/delete_dev_action.png)
 
 The dialog will display the identifier of the device action you are deleting.
 
