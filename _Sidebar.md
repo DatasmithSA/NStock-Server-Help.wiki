@@ -17,7 +17,7 @@
   - [Device Errors](Device-Errors)
   - [Server Errors](Server-Errors) 
 * Warehouse
-  - [Load Validations](Load-Validation-Headers)
+  - [Load Validations](Load-Validation-Header)
   - [Load Validation Lines](Load-Validation-Lines)
   - [Load Validations](Load-Validation-Pallets)
   - [Load Validation Pallet Lines](Load-Validation-Pallet-Lines)
