@@ -21,9 +21,6 @@ This screen displays the lists of user actions
 ![](images/buttons/delete_button.png)
 
 This button will prompt the delete operator dialog:
-
-![](images/screenshots/dialogs/delete_useraction_dialog.png)
-
 The dialog will display the identifier of the operator you are deleting.
 
 **Buttons**
