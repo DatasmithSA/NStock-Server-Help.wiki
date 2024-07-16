@@ -7,12 +7,16 @@ This screen displays the lists of load validation assignments acquired from D365
 ![](images/screenshots/lv_header.png)
 
 **Displayed Details**
-* Pallet Id
+* Shipment
+* Order
 * Validated By
 * Validated
 * Loaded By
 * Loaded
+* Receipt
+* Delivery sent
 * Delivered
+* Source sent
 * Date Created
 
 
