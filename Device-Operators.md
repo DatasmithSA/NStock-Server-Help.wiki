@@ -4,7 +4,7 @@
 
 This screen displays the lists of operators registered for use of the device
 
-![](images/screenshots/tables/operators.png)
+![](images/screenshots/operators.png)
 
 **Displayed Details**
 * Identifier
@@ -28,11 +28,6 @@ Click button to display the create dialog.
 ![](images/buttons/create_button.png)
 
 This dialog will display the required fields for a device operator.
-
-![](images/screenshots/dialogs/operator_create.png)
-
-
-
 
 **Operator Details**
 * Identifier : login user name
@@ -114,8 +109,6 @@ This dialog will display the current details for a registered device operator.
 # Delete
 
 This button will prompt the delete operator dialog:
-
-![](images/screenshots/dialogs/delete_operator_dialog.png)
 
 The dialog will display the identifier of the operator you are deleting.
 
