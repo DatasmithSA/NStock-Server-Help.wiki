@@ -16,18 +16,6 @@ This screen displays the lists of user actions
 * New : The new value , post the change.
 * Date : The date the action was performed.
 
-## Record buttons:
-
-These are the buttons which appear after you select a record (user action).
-
-![](images/buttons/ua_record_buttons.png)
-
-# Appr
-
-![](images/buttons/appr_button.png)
-
-On click of this button the user action will be saved, as well as the details for the user who approved.
-
 # Delete
 
 ![](images/buttons/delete_button.png)
