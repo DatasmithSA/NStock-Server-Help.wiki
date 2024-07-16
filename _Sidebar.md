@@ -19,5 +19,5 @@
 * Warehouse
   - [Load Validations](Load-Validation-Header)
   - [Load Validation Lines](Load-Validation-Lines)
-  - [Load Validations](Load-Validation-Pallets)
+  - [Load Validation Pallets](Load-Validation-Pallets)
   - [Load Validation Pallet Lines](Load-Validation-Pallet-Lines)
