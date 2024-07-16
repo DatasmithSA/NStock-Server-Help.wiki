@@ -1,4 +1,4 @@
-![](images/logo/logo-small.png)
+![](images/logo/logo-01.png)
 
 This wiki provides help documentation for the NStock Website
 
