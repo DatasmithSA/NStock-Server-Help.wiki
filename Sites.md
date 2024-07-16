@@ -4,7 +4,7 @@
 
 This screen displays the lists of users registered to the website
 
-![](images/screenshots/tables/sites.png)
+![](images/screenshots/sites.png)
 
 **Displayed Details**
 * Name
