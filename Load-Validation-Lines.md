@@ -2,21 +2,23 @@
 
 ## List (Data)
 
-This screen displays the lists of load validation assignments acquired from D365 
+This screen displays the lists of load validation assignment lines acquired from D365 
 
-![](images/screenshots/lv_header.png)
+![](images/screenshots/lv_lines.png)
 
 **Displayed Details**
-* Shipment
-* Order
+* Transfer
+* Line NO.
+* Item No.
+* Description
+* From (Transfer From)
+* To (Transfer To)
+* UOM Code
+* Qty per UOM
+* Required
+* Loaded
 * Validated By
 * Validated
-* Loaded By
-* Loaded
-* Receipt
-* Delivery sent
-* Delivered
-* Source sent
 * Date Created
 
 
@@ -26,14 +28,23 @@ Click button to display the create dialog.
 
 ![](images/buttons/create_button.png)
 
-This dialog will display the required fields for a new product.
-
-![](images/screenshots/dialogs/create_products_dialog.png)
+This dialog will display the required fields for a new assignment line.
 
 **Details**
-* Shipment Number
-* Order Number
+* Shipment No
+* Transfer Order Number
+* Line Number
+* Item Number
+* Item Description
+* Unit of Measure
+* Quantity To Load
+* Outstanding Quantity
+* Receipt Date
 * Shipment Date
+* Base UOM
+* Quantity Per UOM
+* Unit Cost
+* Outstanding Cost
 
 **Buttons**
 * Ok Button     : Save new assignment.
@@ -43,28 +54,7 @@ This dialog will display the required fields for a new product.
 
 ![](images/buttons/edit.png)
 
-This dialog will display the current details for a registered load validation assignment.
-
-**Details**
-* Shipment Number
-* Order Number
-* Shipment Date
-* Receipt Number
-* Receipt Id
-
- Operator details
-   * Completed By Operator Details
-   * Loaded By Operator Details
-
-Integration details
-  * Sent to Delivery System Date
-  * Delivered Date
-  * Sent to source system date
-
-
-**Buttons**
-* Ok Button     : Update stock take details.
-* Cancel Button : Close button.
+This dialog will display the current details for a registered load validation assignment line.
 
 # Delete
 
