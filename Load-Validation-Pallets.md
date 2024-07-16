@@ -39,8 +39,9 @@ The dialog will display the details of the assignment pallet you are deleting.
 * Ok Button : Will delete the selected record.
 * Cancel Button : Will close the dialog.
 
+# Label
 
-
-
+![](images/buttons/label.png)
+This button will request for the pallet pdf to be printed, this is only applicable to valdiated pallets only
 
 
