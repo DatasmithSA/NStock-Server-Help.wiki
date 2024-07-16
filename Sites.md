@@ -2,7 +2,7 @@
 
 ## List (Data)
 
-This screen displays the lists of users registered to the website
+This screen displays the lists of sites registered to the website
 
 ![](images/screenshots/sites.png)
 
@@ -43,7 +43,7 @@ The dialog will display the site you are deleting.
 
 **Buttons**
 * Ok Button : Will delete the selected record.
-* Cancel Button : Will close the user dialog button.
+* Cancel Button : Will close the site dialog button.
 
 
 
