@@ -23,8 +23,6 @@ This screen displays the lists of operators registered for use of the device
 
 ## Create 
 
-**`The operator identifier has to match an operator on the WMS, by using the same operator identifier`**, See **"[Operator (WMS)](Create-WMS-Operator)" page for further instructions.**
-
 Click button to display the create dialog.
 
 ![](images/buttons/create_button.png)
