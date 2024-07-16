@@ -4,7 +4,7 @@
 
 This screen displays the lists of load validation assignment lines acquired from D365 
 
-![](images/screenshots/lv_pallet_lines.png)
+![](images/screenshots/lv_lines.png)
 
 **Displayed Details**
 * Transfer
