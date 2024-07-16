@@ -4,7 +4,7 @@
 
 This screen displays the lists of load validation assignment pallets acquired from D365 
 
-![](images/screenshots/lv_pallet_headers.png)
+![](images/screenshots/lv_pallet_header.png)
 
 **Displayed Details**
 * Pallet Id
