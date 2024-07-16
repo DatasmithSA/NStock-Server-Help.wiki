@@ -79,6 +79,11 @@ The dialog will display the details of the assignment you are deleting.
 * Cancel Button : Will close the dialog.
 
 
+# Label
+
+![](images/buttons/label.png)
+This button will request for the pallet pdf collection to be printed, this is only applicable to validated load validation assignments only
+
 
 
 
