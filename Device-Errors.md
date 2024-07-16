@@ -4,7 +4,7 @@
 
 This screen displays the lists of device errors
 
-![](images/screenshots/tables/device_errors.png)
+![](images/screenshots/device_errors.png)
 
 **Displayed Details**
 * S/N : The serial number of the device the action belongs to.
@@ -22,9 +22,7 @@ This screen displays the lists of device errors
 ![](images/buttons/view.png)
 
 This dialog will display the details for the selected device error.
-
 ![](images/dialogs/device_error_view.png)
-
 **Device Error Details**
 * Date Created
 * Exception Message
@@ -60,9 +58,6 @@ This dialog will display the details for the selected device error.
 ![](images/buttons/delete_button.png)
 
 This button will prompt the delete device dialog:
-
-![](images/dialogs/delete_deverror_dialog.png)
-
 The dialog will display the date of the device error you are deleting.
 
 **Buttons**
