@@ -28,15 +28,15 @@ Click button to display the create dialog.
 This dialog will display the required fields for a new assignment line.
 
 **Details**
-* Barcode
-* Item No.
-* Description
-* UOM Code
-* Batch Code
-* Qty Loaded
-* Validated By
-* Delivered
-* Qty Delivered
+* Barcode - The item barcode for the line on the pallet
+* Item No. - The item number for the line on the pallet
+* Description - The item description for the line on the pallet.
+* UOM Code - The assigned unit of measure code
+* Batch Code - The batch code for the pallet line
+* Qty Loaded - The loaded quantity for the pallet line
+* Validated By - The operator who validated the line item.
+* Delivered - The date and time pallet line was delivered
+* Qty Delivered - The quantity delivered for the pallet line
 
 **Buttons**
 * Ok Button     : Save new assignment.
