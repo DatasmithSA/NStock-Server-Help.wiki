@@ -7,12 +7,12 @@ This screen displays the lists of load validation assignment pallets acquired fr
 ![](images/screenshots/lv_pallet_header.png)
 
 **Displayed Details**
-* Pallet Id
-* Validated By
-* Validated
-* Loaded By
-* Loaded
-* Delivered
+* Pallet Id - The pallets identifier which can be used when loading a pallet.
+* Validated By - The operator who validated the pallet.
+* Validated - The date and time the pallet was validated.
+* Loaded By - The operator who loaded the pallet.
+* Loaded - The date and time the pallet was loaded.
+* Delivered - The date and time the pallet was delivered
 * Date Created
 
 ## Create 
@@ -24,7 +24,7 @@ Click button to display the create dialog.
 This dialog will display the required fields.
 
 **Details**
-* Pallet Id
+* Pallet Id - The pallet Id you want to assign to the pallet.
 
 **Buttons**
 * Ok Button     : Save new assignment.
@@ -33,6 +33,7 @@ This dialog will display the required fields.
 # Delete
 
 This button will prompt the delete assignment:
+![](images/buttons/delete_button.png)
 The dialog will display the details of the assignment pallet you are deleting.
 
 **Buttons**
@@ -43,6 +44,10 @@ The dialog will display the details of the assignment pallet you are deleting.
 
 ![](images/buttons/label.png)
 
-This button will request for the pallet pdf to be printed, this is only applicable to validated pallets only
+This button will request for the pallet pdf to be printed, this is only applicable to validated pallets only.
+The Pallet will display the following:
+> * QR code
+> * Pallet details
+> * Pallet lines
 
 
