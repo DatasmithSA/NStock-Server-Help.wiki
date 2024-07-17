@@ -54,13 +54,13 @@ This dialog will display the current details for a registered load validation as
 * Receipt Id - The receipt Id acquired from the source system
 
  Operator details
-   * Completed By Operator Details
-   * Loaded By Operator Details
+   * Completed By Operator Details - The operator who completed the loading assignment on the device.
+   * Loaded By Operator Details - The operator who confirmed that the pallets belonging to the assignment were loaded.
 
 Integration details
-  * Sent to Delivery System Date
-  * Delivered Date
-  * Sent to source system date
+  * Sent to Delivery System Date - The date and time a trip was sent to the delivery system
+  * Delivered Date - The date and time the assignment was delivered
+  * Sent to source system date - The date and time the assignment was sent back to the source
 
 
 **Buttons**
