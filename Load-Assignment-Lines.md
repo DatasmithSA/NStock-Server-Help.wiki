@@ -7,18 +7,18 @@ This screen displays the lists of load validation assignment lines acquired from
 ![](images/screenshots/lv_lines.png)
 
 **Displayed Details**
-* Transfer
-* Line NO.
-* Item No.
-* Description
-* From (Transfer From)
-* To (Transfer To)
-* UOM Code
-* Qty per UOM
-* Required
-* Loaded
-* Validated By
-* Validated
+* Transfer - The order number acquired from the source system
+* Line No. - The line number assigned to the assignment line.
+* Item No. - The item number of the to be validated and loaded.
+* Description - The item description of the to be validated and loaded.
+* From (Transfer From) - The transfer from location.
+* To (Transfer To) - The transfer to location
+* UOM Code - The assigned unit of measure code
+* Qty per UOM - The amount of items in a single unit of measure
+* Required - The required quantity of items to be picked
+* Loaded - The date and time the line was loaded
+* Validated By - The operator who validated the line item.
+* Validated - The date and time the line item was validated.
 * Date Created
 
 
@@ -31,8 +31,8 @@ Click button to display the create dialog.
 This dialog will display the required fields for a new assignment line.
 
 **Details**
-* Shipment No
-* Transfer Order Number
+* Shipment No - The shipment number of the lines header assignment
+* Transfer Order Number -  the 
 * Line Number
 * Item Number
 * Item Description
