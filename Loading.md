@@ -85,7 +85,10 @@ The dialog will display the details of the assignment you are deleting.
 ![](images/buttons/label.png)
 
 This button will request for the pallet pdf collection to be printed, this is only applicable to validated load validation assignments only
-
+The reports will display the following:
+> * QR code
+> * Pallet details
+> * Pallet lines
 
 # Download
 
