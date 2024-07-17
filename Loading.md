@@ -1,4 +1,7 @@
-![](images/logo/logo-small.png)
+<p align="center">
+  ![](images/logo/logo-small.png)
+</p>
+
 
 ## List (Data)
 
