@@ -32,19 +32,19 @@ This dialog will display the required fields for a new assignment line.
 
 **Details**
 * Shipment No - The shipment number of the lines header assignment
-* Transfer Order Number -  the 
-* Line Number
-* Item Number
-* Item Description
-* Unit of Measure
-* Quantity To Load
-* Outstanding Quantity
-* Receipt Date
-* Shipment Date
-* Base UOM
-* Quantity Per UOM
-* Unit Cost
-* Outstanding Cost
+* Transfer Order Number - The order number acquired from the source system
+* Line Number - The line number assigned to the assignment line.
+* Item Number - The item number of the to be validated and loaded.
+* Item Description - The item description of the to be validated and loaded.
+* Unit of Measure - The unit of measure for the specified item.
+* Quantity To Load - The required quantity of items to be loaded
+* Outstanding Quantity - The remaining quantity to be picked
+* Receipt Date - The date and time the receipt was generated
+* Shipment Date - The date and time the line was shipped
+* Base UOM - The assigned unit of measure code
+* Quantity Per UOM - The amount of items in a single unit of measure
+* Unit Cost - The cost of a single unit 
+* Outstanding Cost - The outstanding amount to be paid
 
 **Buttons**
 * Ok Button     : Save new assignment.
