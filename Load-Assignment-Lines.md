@@ -60,7 +60,7 @@ This dialog will display the current details for a registered load validation as
 
 This button will prompt the delete assignment:
 
-![](images/dialogs/delete_products_dialog.png)
+![](images/button/delete_button.png)
 
 The dialog will display the details of the assignment you are deleting.
 
