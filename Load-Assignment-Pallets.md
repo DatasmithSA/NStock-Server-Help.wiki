@@ -33,7 +33,9 @@ This dialog will display the required fields.
 # Delete
 
 This button will prompt the delete assignment:
+
 ![](images/buttons/delete_button.png)
+
 The dialog will display the details of the assignment pallet you are deleting.
 
 **Buttons**
