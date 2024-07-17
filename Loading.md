@@ -71,7 +71,7 @@ Integration details
 
 This button will prompt the delete assignment:
 
-![](images/dialogs/delete_products_dialog.png)
+![](images/buttons/delete_button.png)
 
 The dialog will display the details of the assignment you are deleting.
 
