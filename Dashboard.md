@@ -1,6 +1,6 @@
 **NStock Application**
 
-![](images/logo/logo-01.png)
+<p align="center"><img src="images/logo/logo-small.png"></p>
 
 # Dashboard
 
