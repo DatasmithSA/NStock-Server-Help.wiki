@@ -51,6 +51,9 @@ This dialog will display the current details for a registered load validation as
 # Delete
 
 This button will prompt the delete assignment:
+
+![](images/buttons/delete_button.png)
+
 The dialog will display the details of the assignment you are deleting.
 
 **Buttons**
