@@ -1,5 +1,5 @@
 <p align="center">
-  ![](images/logo/logo-small.png)
+  <img width="460" height="300" src="images/logo/logo-small.png">
 </p>
 
 
