@@ -18,6 +18,6 @@
   - [Server Errors](Server-Errors) 
 * Warehouse
   - [Loading](Load-Validation-Header)
-  >   - [Load Validation Lines](Load-Validation-Lines)
-  >   - [Load Validation Pallets](Load-Validation-Pallets)
-  >   - [Load Validation Pallet Lines](Load-Validation-Pallet-Lines)
+  >   - [Lines](Load-Validation-Lines)
+  >   - [Pallets](Load-Validation-Pallets)
+  > >   - [Lines](Load-Validation-Pallet-Lines)
