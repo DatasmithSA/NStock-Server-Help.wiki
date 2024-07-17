@@ -1,4 +1,4 @@
-![](images/logo/logo-01.png)
+![](images/logo/logo-small.png)
 
 ## List (Data)
 
