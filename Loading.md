@@ -3,21 +3,21 @@
 
 ## List (Data)
 
-This screen displays the lists of load validation assignments acquired from D365 
+This screen displays the lists of loading assignments acquired from the source system
 
 ![](images/screenshots/lv_header.png)
 
 **Displayed Details**
-* Shipment
-* Order
-* Validated By
-* Validated
-* Loaded By
-* Loaded
-* Receipt
-* Delivery sent
-* Delivered
-* Source sent
+* Shipment -  This the shipment number acquired from the source system.
+* Order - This is the order number belonging to the collection of lines assigned to this assignment.
+* Validated By - The operator who completed the loading assignment on the device.
+* Validated - The date and time the assignment was completed.
+* Loaded By - The operator who confirmed that the pallets belonging to the assignment were loaded.
+* Loaded - The date and time the pallets belonging to the assignment were loaded.
+* Receipt - The receipt number returned from the source system after integration 
+* Delivery sent - The date and time a trip was sent to the delivery system
+* Delivered - The date and time the assignment was delivered
+* Source sent - The date and time the assignment was sent back to the source
 * Date Created
 
 
@@ -32,9 +32,9 @@ This dialog will display the required fields for a new product.
 ![](images/screenshots/dialogs/create_products_dialog.png)
 
 **Details**
-* Shipment Number
-* Order Number
-* Shipment Date
+* Shipment Number - The shipment number acquired from the source system
+* Order Number - This is the order number belonging to the collection of lines assigned to this assignment.
+* Shipment Date - The shipment date acquired from the source system
 
 **Buttons**
 * Ok Button     : Save new assignment.
@@ -47,11 +47,11 @@ This dialog will display the required fields for a new product.
 This dialog will display the current details for a registered load validation assignment.
 
 **Details**
-* Shipment Number
-* Order Number
-* Shipment Date
-* Receipt Number
-* Receipt Id
+* Shipment Number - The shipment number acquired from the source system
+* Order Number - This is the order number belonging to the collection of lines assigned to this assignment.
+* Shipment Date - The shipment date acquired from the source system
+* Receipt Number - The receipt number acquired from the source system (can be used as a reference)
+* Receipt Id - The receipt Id acquired from the source system
 
  Operator details
    * Completed By Operator Details
