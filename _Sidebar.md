@@ -17,7 +17,7 @@
   - [Device Errors](Device-Errors)
   - [Server Errors](Server-Errors) 
 * Warehouse
-  - [Loading](Loading-Assignment)
-  >   - [Lines](Load-Validation-Lines)
-  >   - [Pallets](Load-Validation-Pallets)
-  > >   - [Lines](Load-Validation-Pallet-Lines)
+  - [Loading](Loading)
+  >   - [Lines](Load-Assignment-Lines)
+  >   - [Pallets](Load-Assignment-Pallets)
+  > >   - [Lines](Load-Assignment-Pallet-Lines)
