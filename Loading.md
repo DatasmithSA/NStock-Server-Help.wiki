@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="460" height="300" src="images/logo/logo-small.png">
+  <img src="images/logo/logo-small.png">
 </p>
 
 
