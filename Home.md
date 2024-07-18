@@ -1,4 +1,4 @@
-![](images/logo/logo-01.png)
+<p align="center"><img src="images/logo/logo-01.png"></p>
 
 This wiki provides help documentation for the NStock Website
 
