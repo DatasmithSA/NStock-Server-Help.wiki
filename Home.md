@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo/logo-01.png"></p>
+<p align="center"><img height="500" src="images/logo/logo-01.png"></p>
 
 This wiki provides help documentation for the NStock Website
 
