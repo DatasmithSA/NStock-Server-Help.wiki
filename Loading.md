@@ -3,11 +3,16 @@
 ## Process
 
 The data has to be acquired from the source system and sent back once it has been loaded. 
-1. Download the Load assignments by clicking the download button 
-2. Complete the selected Load Assignment on the mobile application by entering the selected shipment number and provide the validation details
-3. Load the assignment using the mobile application by entering the shipment number and pallet Id.
-4. Select the loaded assignment and click the deliver button.
-5. Once the Source system sends back the details the records will be updated.
+1. Downloading Shipments into Load Assignments. 
+   -> Download the Load assignments by clicking the download button 
+2. Doing the load validation on the mobile app 
+   -> Complete the selected Load Assignment on the mobile application by entering the selected shipment number and provide the validation details
+3. Doing the loading on the mobile app. 
+   -> Load the assignment using the mobile application by entering the shipment number and pallet Id.
+4. Sending to Delivery system. 
+   -> Select the loaded assignment and click the deliver button.
+5. Receiving from the delivery system.
+   -> Once the Source system sends back the details the records will be updated.
 
 ## List (Data)
 
