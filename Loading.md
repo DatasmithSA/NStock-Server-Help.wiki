@@ -2,7 +2,7 @@
 
 ## Process
 
-The data has to be acquired from the source system and sent back once it has been loaded. 
+The data has to be acquired from the source system and sent back once it has been loaded and delivered. 
 1. Downloading Shipments into Load Assignments. 
    -> Download the Load assignments by clicking the download button 
 2. Doing the load validation on the mobile app 
