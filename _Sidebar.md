@@ -23,3 +23,4 @@
   > >   - [Lines](Load-Assignment-Pallet-Lines)
 * Process
   - [Picking](Picking)
+  - [Replenishment](Replenishment)
