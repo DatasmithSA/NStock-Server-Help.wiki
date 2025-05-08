@@ -21,3 +21,5 @@
   >   - [Lines](Load-Assignment-Lines)
   >   - [Pallets](Load-Assignment-Pallets)
   > >   - [Lines](Load-Assignment-Pallet-Lines)
+* Process
+ - [Picking](Picking)
