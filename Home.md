@@ -3,11 +3,14 @@
 This wiki provides help documentation for the NStock Website
 
 The website will be used to manage the following processes:
-* Website Users
-* Device Operators
+* Users
+* Operators
 * Devices
 * Products
-* Load Validation Assignments
+* Product Categories
+* Slots
+* Stock Takes
+* Loading
 
 Users on the system will be able to see the actions performed by the following:
 * Website Users
