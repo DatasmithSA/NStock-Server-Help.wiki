@@ -16,5 +16,3 @@
 
 ![](images/screenshots/replenishment/reple_assignment_operator.png)
 
-
-reple_assignment_operator
