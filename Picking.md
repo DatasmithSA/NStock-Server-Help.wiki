@@ -30,6 +30,12 @@ First you need to create wave.
 
 ![](images/screenshots/wave/picking_process_open_from.png)
 
+* It is showing picking assignment lists. 
+
+![](images/screenshots/picking/picking_assignments.png)
+
+
+
 
 
 
