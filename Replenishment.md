@@ -3,5 +3,5 @@
 * Create replenishment from menu
 
 
-![](images/screenshots/wave/replenishment/replenishment_assignment.png)
+![](images/screenshots/replenishment/replenishment_assignment.png)
 
