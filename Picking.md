@@ -7,3 +7,6 @@ First you need to create wave.
   *  Wave monitor
     * Create
 
+
+![](images/screenshots/operators.png)
+
