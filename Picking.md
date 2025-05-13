@@ -26,6 +26,13 @@ First you need to create wave.
 
 ![](images/screenshots/wave/wave_list.png)
 
+* For creating picking process need to open from menu
+
+![](images/screenshots/wave/picking_process_open_from.png)
+
+
+
+
 
 
 
