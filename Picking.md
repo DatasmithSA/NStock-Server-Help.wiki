@@ -34,6 +34,32 @@ First you need to create wave.
 
 ![](images/screenshots/picking/picking_assignments.png)
 
+* Pick assignment details
+
+![](images/screenshots/picking/pick_assignment_detail.png)
+
+
+* Pick assignment lines 
+
+![](images/screenshots/picking/pick_assignment_lines.png)
+
+
+*Pick assignment batches
+
+![](images/screenshots/picking/pick_assignment_batches.png)
+
+* For mobile app you need to assign replenishment to any operator
+
+![](images/screenshots/picking/picking_assign_operator.png)
+
+
+
+
+
+
+
+
+
 
 
 
