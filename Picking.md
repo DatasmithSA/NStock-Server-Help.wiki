@@ -10,3 +10,15 @@ First you need to create wave.
 
 ![](images/screenshots/wave/wave_menu_option.png)
 
+* Create wave
+
+![](images/screenshots/wave/wave_blank.png)
+
+![](images/screenshots/wave/create_wave.png)
+
+![](images/screenshots/wave/wave_list.png)
+
+
+
+
+
