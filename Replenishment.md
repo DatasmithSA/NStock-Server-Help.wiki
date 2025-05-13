@@ -14,7 +14,7 @@
 
 * For doing replenishment in mobile app you need to assign replenishment to any operator.
 
-![](images/screenshots/replenishment/reple_assignment_operator.png
+![](images/screenshots/replenishment/reple_assignment_operator.png)
 
 
 reple_assignment_operator
