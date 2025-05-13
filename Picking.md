@@ -17,6 +17,11 @@ First you need to create wave.
 
 ![](images/screenshots/wave/create_wave.png)
 
+* After create wave dialog
+
+![](images/screenshots/wave/release_wave.png)
+ 
+
 * Wave list after create wave
 
 ![](images/screenshots/wave/wave_list.png)
