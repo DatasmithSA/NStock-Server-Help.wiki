@@ -8,5 +8,5 @@ First you need to create wave.
     * Create
 
 
-![](images/screenshots/operators.png)
+![](images/screenshots/wave/wave_menu_option.png)
 
