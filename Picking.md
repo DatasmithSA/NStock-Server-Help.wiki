@@ -1,3 +1,5 @@
+<p align="center"><img src="images/logo/logo-small.png"></p>
+
 Picking Process : 
 
 First you need to create wave. 
