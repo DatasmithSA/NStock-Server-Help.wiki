@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-* Create replenishment from menu
+* Go to the replenishment from menu
 
 ![](images/screenshots/replenishment/replenishment_menu_option.png)
 
