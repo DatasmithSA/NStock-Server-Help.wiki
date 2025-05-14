@@ -52,6 +52,7 @@ This screen displays the lists of slots.
 
 ![](images/screenshots/slot/generate_Slot.png)
 
+# Import
 
 ![](images/screenshots/slot/import_slot.png)
 
