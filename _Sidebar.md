@@ -6,6 +6,7 @@
 * [Log In](Log-In-Dialog)
 * [Dashboard](Dashboard)
 * Manage
+  - [Slots](Slots)
   - [Users](Website-Users)  
   - [Sites](Sites)
   - [Operators](Device-Operators) 
