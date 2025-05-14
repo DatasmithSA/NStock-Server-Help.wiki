@@ -38,9 +38,10 @@ This screen displays the lists of slots.
 
 ![](images/buttons/create_button.png)
 
+![](images/buttons/generate_label.png)
+
 ![](images/screenshots/slot/crerate_slot.png)
 
-![](images/buttons/generate_label.png)
 
 ![](images/screenshots/slot/slot_table_generate.png)
 
