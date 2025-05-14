@@ -32,6 +32,9 @@ This screen displays the lists of slots.
 * Label : Showing checkbox filled if labelled
 
 
+![](images/screenshots/slot/crerate_slot.png)
+
+
 
 
 
