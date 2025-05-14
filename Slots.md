@@ -31,6 +31,7 @@ This screen displays the lists of slots.
 * Res.Qty : 
 * Label : Showing checkbox filled if labelled
 
+# Search
 
 ![](images/buttons/search.png)
 
