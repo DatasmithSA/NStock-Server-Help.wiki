@@ -21,6 +21,8 @@
   >   - [Lines](Load-Assignment-Lines)
   >   - [Pallets](Load-Assignment-Pallets)
   > >   - [Lines](Load-Assignment-Pallet-Lines)
+* Business Data
+  - [Wave Monitor](Wave-Monitor)
 * Process
   - [Picking](Picking)
   - [Replenishment](Replenishment)
