@@ -4,3 +4,5 @@
 ## List (Slots)
 
 This screen displays the lists of slots.
+
+![](images/screenshots/slot/slots_list.png)
