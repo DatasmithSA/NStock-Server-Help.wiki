@@ -23,6 +23,7 @@
   > >   - [Lines](Load-Assignment-Pallet-Lines)
 * Business Data
   - [Wave Monitor](Wave-Monitor)
+  - [Sales Orders](Sales-Orders)
 * Process
   - [Picking](Picking)
   - [Replenishment](Replenishment)
