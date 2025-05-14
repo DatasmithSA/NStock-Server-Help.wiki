@@ -8,23 +8,7 @@ First you need to create wave.
     * Create
 
 
-![](images/screenshots/wave/wave_menu_option.png)
 
-* Create wave
-
-![](images/screenshots/wave/wave_blank.png)
-
-
-![](images/screenshots/wave/create_wave.png)
-
-* After create wave dialog
-
-![](images/screenshots/wave/release_wave.png)
- 
-
-* Wave list after create wave
-
-![](images/screenshots/wave/wave_list.png)
 
 * For creating picking process need to open from menu
 
