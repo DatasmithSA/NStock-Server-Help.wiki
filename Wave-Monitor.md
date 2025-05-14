@@ -13,11 +13,12 @@ Wave Monitor
 
 ![](images/screenshots/wave/create_wave.png)
 
-* After create wave dialog
-
-![](images/screenshots/wave/release_wave.png)
- 
 
 * Wave list after create wave
 
 ![](images/screenshots/wave/wave_list.png)
+
+* Need to release wave
+
+
+![](images/screenshots/wave/release_wave.png)
