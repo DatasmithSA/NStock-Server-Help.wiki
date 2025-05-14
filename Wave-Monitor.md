@@ -1,5 +1,7 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
+* Open Wave monitor from Business Data
+
 ![](images/screenshots/wave/wave_menu_option.png)
 
 * Create wave
