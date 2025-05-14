@@ -31,14 +31,16 @@ This screen displays the lists of slots.
 * Res.Qty : 
 * Label : Showing checkbox filled if labelled
 
-* Search : 
 
 ![](images/buttons/search.png)
 
 ![](images/screenshots/slot/slot_search.png)
 
+![](images/buttons/create_button.png)
 
 ![](images/screenshots/slot/crerate_slot.png)
+
+![](images/buttons/generate_label.png)
 
 ![](images/screenshots/slot/slot_table_generate.png)
 
