@@ -37,7 +37,11 @@ This screen displays the lists of slots.
 
 ![](images/screenshots/slot/slot_search.png)
 
+# Create
+
 ![](images/buttons/create_button.png)
+
+# Label
 
 ![](images/buttons/generate_label.png)
 
