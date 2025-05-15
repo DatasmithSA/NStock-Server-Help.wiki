@@ -6,7 +6,7 @@
 * [Log In](Log-In-Dialog)
 * [Dashboard](Dashboard)
 * System Setup
-  - [Sites](Sites)
+  - [Sites](System-Sites)
   - [User Roles](User-Roles)
   - [User Rights](User-Rights)
   - [Device Config](Device-Config)
