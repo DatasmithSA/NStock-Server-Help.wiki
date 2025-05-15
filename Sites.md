@@ -43,7 +43,7 @@ The dialog will display the site you are deleting.
 
 **Buttons**
 * Ok Button : Will delete the selected record.
-* Cancel Button : Will close the site dialog button.
+* Cancel Button : Will close the site dialog button. 
 
 
 
