@@ -15,5 +15,14 @@ This screen displays the lists of Sales Orders.
 
 ![](images/screenshots/sales_order/create_sales_order_2.png)
 
+# Sales Order Items
+
+![](images/buttons/sales_order_items.png)
+
+![](images/screenshots/sales_order/sales_order_items.png)
+
+# Pick Assignments
+
+
 
 
