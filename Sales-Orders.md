@@ -23,6 +23,25 @@ This screen displays the lists of Sales Orders.
 
 # Pick Assignments
 
+![](images/screenshots/sales_order/pick_assignment.png)
+
+* After select pick assignment getting more options as top buttons
+
+![](images/screenshots/sales_order/select_pick_assignment.png)
+
+
+# Pick Assignment lines
+
+![](images/screenshots/sales_order/pick_assignment_lines.png)
+
+* After select pick assignment lines getting more optiond as top buttons
+
+![](images/screenshots/sales_order/sel_pick_ass_lines.png)
+
+# Pick Assignment Batches
+
+![](images/screenshots/sales_order/pick_assign_batches.png)
+
 
 
 
