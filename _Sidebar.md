@@ -5,18 +5,25 @@
 * [About](About-Page)
 * [Log In](Log-In-Dialog)
 * [Dashboard](Dashboard)
+* Site Setup
+  - [Areas](Areas)
+  - [Slot Sizes](Slot-Sizes)
+  - [Product Categories](Product-Categories)
+  - [Wave Configs](Wave-Configs)
+  - [Route Configs](Route-Configs)
+  - [Delivery Locations](Delivery-Locations)
+* Logs
+  - [User Actions](User-Actions)
+  - [Device Actions](Device-Actions)  
+  - [Device Errors](Device-Errors)
+  - [Server Errors](Server-Errors)
 * Manage
   - [Slots](Slots)
   - [Users](Website-Users)  
   - [Sites](Sites)
   - [Operators](Device-Operators) 
   - [Devices](Devices)  
-  - [Products](Products)
-* Logs
-  - [User Actions](User-Actions)
-  - [Device Actions](Device-Actions)  
-  - [Device Errors](Device-Errors)
-  - [Server Errors](Server-Errors) 
+  - [Products](Products) 
 * Warehouse
   - [Loading](Loading)
   >   - [Lines](Load-Assignment-Lines)
