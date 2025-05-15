@@ -5,6 +5,11 @@
 * [About](About-Page)
 * [Log In](Log-In-Dialog)
 * [Dashboard](Dashboard)
+* System Setup
+  - [Sites](Sites)
+  - [User Roles](User-Roles)
+  - [User Rights](User-Rights)
+  - [Device Config](Device-Config)
 * Site Setup
   - [Areas](Areas)
   - [Slot Sizes](Slot-Sizes)
