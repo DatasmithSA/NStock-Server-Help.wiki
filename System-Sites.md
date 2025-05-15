@@ -5,4 +5,4 @@
 
 This screen displays the lists of Sites.
 
-![](images/screenshots/sales_order/sys_setup_sites.png)
+![](images/screenshots/sys_setup_sites.png)
