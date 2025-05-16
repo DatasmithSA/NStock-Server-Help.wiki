@@ -4,7 +4,7 @@
 
 This screen displays the lists of device errors
 
-![](images/screenshots/device_errors.png)
+![](images/screenshots/device_error_new.png)
 
 **Displayed Details**
 * S/N : The serial number of the device the action belongs to.
