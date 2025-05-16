@@ -4,7 +4,7 @@
 
 This screen displays the lists of server errors
 
-![](images/screenshots/server_errors.png)
+![](images/screenshots/server_error_new.png)
 
 **Displayed Details**
 * Error: The recorded error message.
