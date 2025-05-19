@@ -14,6 +14,13 @@ This screen displays the lists of cycle counts.
 
 ![](images/screenshots/cycleCounts/create_cycle_count_2.png)
 
+* Edit
+
+You can also edit cycle count after creating it.
+
+![](images/screenshots/cycleCounts/edit_Cycle_count.png)
+
+
 
 * After select any cycle count row. it will display two buttons. Entries and Variances
 
