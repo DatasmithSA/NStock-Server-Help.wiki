@@ -4,7 +4,7 @@
 
 This screen displays the lists of stock takes on the system.
 
-![](images/screenshots/stockTake/stock_takes_list.png)
+![](images/screenshots/stockStake/stock_takes_list.png)
 
 **Displayed Details**
 * Name : The registered name of the stock take.
