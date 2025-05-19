@@ -20,7 +20,7 @@ Click button to display the create dialog.
 
 This dialog will display the required fields for a Stock Take.
 
-![](images/screenshots/dialogs/create_stocktake_dialog.png)
+![](images/screenshots/stockStake/create_stock_stake.png)
 
 **Details**
 * Name 
@@ -37,7 +37,14 @@ These are the buttons which appear after you select a record (stock take).
 ![](images/buttons/stocktake_record_buttons.png)
 
 * Entries Button : This button will redirect the user to the [Entries](Stock-Take-Entries) page, which will show all related records for selected device
+
+![](images/screenshots/stockStake/stock_take_entries.png)
+
+
 * Valuations Button: This button will redirect the user to the [Valuations](Stock-Take-Valuations)  page, which will show all related records for selected device
+
+![](images/screenshots/stockStake/stock_valuation.png)
+
 
 # Edit
 
