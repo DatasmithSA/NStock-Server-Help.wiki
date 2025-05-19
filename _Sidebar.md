@@ -40,3 +40,5 @@
 * Process
   - [Picking](Picking)
   - [Replenishment](Replenishment)
+  - [Cycle Counts](Cycle-Counts)
+  - [Stock Takes](Stock-Takes)
