@@ -105,9 +105,62 @@ These are the buttons which appear after you select a record (stock take).
 
 ![](images/buttons/stocktake_record_buttons.png)
 
+The Stock Take Entries can be viewed and managed by selecting the Stock Take from the grid and clicking the Entries button.
 * Entries Button : This button will redirect the user to the [Entries](Stock-Take-Entries) page, which will show all related records for selected device
 
 ![](images/screenshots/stockStake/stock_take_entries.png)
+
+* You will notice that an entry has been created for every Slot in the warehouse when using the Slots Based option when creating the Stock Take. You will also notice that the item details or quantities have not been set. The purpose of the stock take process on the mobile app will be to capture the item details and quantities throughout the process and plug them into these entries for us to know what items and how many of them exist in each slot. The following options are available on this screen:
+
+#	Search: 
+    o   You can search for any entry based on any of the fields by entering text into the Search text and clicking search. 
+    o   The entries can also be filtered based on the operator they are assigned to by selecting the operator from the Assigned to Operator drop-down.
+    o	Entries can also be filtered based on the Zone, Aisle, Bay, Bin and Level that they are located in.
+
+#	Assigning entries to operators: 
+   o	System Driven: for a System Driven Stock Take, the entries will need to be assigned to operators for those locations to be counted by specific 
+        operators. Individual entries or all filtered entries can be assigned to an operator. An individual entry can be assigned by clicking the Assign 
+        button, selecting the operator and clicking OK. Multiple entries can be assigned by clicking the Assign All button which will assign all entries 
+        filtered in the grid to a specific operator.
+ 
+When using either method, you will be presented with a drop down of all operators in the Site. Select and operator and click OK to assign the entry/entries to the operator.
+ 
+   o	User Driven: If the System Driven option on the Stock Take is disabled, you will not need to assign entries to the operator because the process 
+        will be user driven i.e. the operator will chose which aisle in which zone they want to count. 
+   o	Online: if the Offline option on the Stock Take is disabled, then the assignment of entries is not needed at all. Operators will instead just 
+        count whatever locations they want in any order and confirmation of counts will be sent from the mobile app to the server in real-time. The 
+        server will check and control which slots have already been counted and by which operator. Hence there will never be a case where an operator 
+        will overwrite another operator’s count. For example, if a location has already been counted the next operator’s count will be taken as the 
+        second/third count or the system will tell the operator that the location for the given slot has already been count (finalized) i.e. we already 
+        have two matching counts.
+
+ •	Empty: one or more entries can be marked as empty in the same fashion as assigning entries to operators. This can also be done during the stock 
+        take on the mobile app. Marking an entry as empty indicates that the quantity is 0 and no item details exist for us to know what products are 
+        stored in these locations.
+
+ •	Reset: entries that have been counted can also be reset  in the same fashion. Resetting an entry clears all the item details and quantities for 
+        the entry/slot thereby allowing you to recount it.
+
+ •	Delete: deleting an entry will permanently delete the entry from the stock take.
+
+ •	Report: once the stock take has been completed a Report button will be available to generated and download a PDF report containing all the stock 
+        valuations.
+
+ •	Properties: the following properties/columns can be seen in the entries grid:
+
+        o   Slot: this is the full location name of the slot to be counted i.e. Zone, Aisle, Bay, Bin, Level.
+        o   Assigned: the operator to which the entry is currently assigned to.
+        o   Item: the item number of the product found in the slot. It is understood that every slot will contain only one type of item in a slot i.e. we 
+             will not expect or cater for different products in the same slot.
+        o   Description: the item description of the product in the given slot.
+        o   Barcode: the barcode of the product in the given slot.
+        o   Count 1: the quantity that was counted in first count as well as the operator that performed the count.
+        o   Count 2: the quantity that was counted in the second count as well as the operator that performed the count.
+        o   Count 3: the quantity that was counted in the third count as well as the operator that performed the count.
+        o   Quantity: the final quantity for the slot i.e. this value is set once two out of three counts match. Once this value is set, the total 
+            quantity for the item across all slots is summed up and set on the stock valuation record for the given item.
+        o   Empty: whether the entry/slot has been marked as empty.
+        o   Counted: the date and time of when the entry quantity has been finalized i.e. when two of the three counts matched.
 
 
 * Valuations Button: This button will redirect the user to the [Valuations](Stock-Take-Valuations)  page, which will show all related records for selected device
