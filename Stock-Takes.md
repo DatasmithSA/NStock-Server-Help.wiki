@@ -1,5 +1,25 @@
 ![](images/logo/ok-2.png)
 
+# About StockTake Process : 
+The stock take process in a warehouse serves the purpose of counting all the stock in all the slots across the warehouse. Unlike the cycle count process, the stock take is performed without any information about what items or quantities exist in any slots i.e. it is a blind count allowing the operators to provide the item details are found in each slot and their quantities. Each slot is counted a minimum of two times, or three times if the first and second count do not match. 
+
+NStock provides a feature to compare expected quantities from the ERP system with actual quantities counted. The totals quantities for each item are stored in stock valuation records. The results can be posted back to the ERP system. Every slot being counted is referred to as a stock take entry. After each entry is counted and the quantity is finalized, the total quantity of that item is summed up across all slots (entries) in the warehouse and this total quantity is set on the stock valuation record. After all items have been counted the stock take is marked as completed and the stock valuations can be sent back to the ERP system.
+
+Summary of steps to complete a stock take:
+   •  Create a Stock Take on the NStock website. When using the Slots Based option, it will also create a stock take entry for each Slot setup on 
+        NStock. If the Slots based option is disabled, the stock take entries will not be created upon creating the Stock Take.
+   •  Download Stock Valuations from the ERP system. These will contain the item details and expected quantities for each item. Stock Valuation is a 
+        term used within the NStock system, while the ERP system might refer to these stock valuations using different terminology e.g. D365 refers to 
+        the document that holds the items as a Physical Inventory Order.
+   •  Operators start counting at each location using the mobile devices.
+      o  Each location needs to be counted a minimum of two times. The first and second count need to be performed by different operators. A third count 
+         may be required if the first and second counts don’t match.
+      o  Once two of three counts match, the final quantity will be set on the entry (slot).
+      o  Once the final quantity for the entry is set, the total quantity of the item is calculated for all entries that can contain the given item. This 
+         total quantity for the item is then set on the stock valuation record.
+   •  Stock Take is marked as completed once all entries (slots) have been counted. This is done manually on the website.
+   •  Stock Valuations are uploaded back to the source system i.e. ERP system.
+
 ## List (Data)
 
 This screen displays the lists of stock takes on the system.
