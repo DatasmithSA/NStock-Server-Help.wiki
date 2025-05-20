@@ -28,17 +28,47 @@ Summary of steps to complete a stock take:
 
    •   Stock Valuations are uploaded back to the source system i.e. ERP system.
 
+* On the Stock Takes page one will be able to see all Stock Takes that exist on the system for the warehouse.
+
 ## List (Data)
 
 This screen displays the lists of stock takes on the system.
 
 ![](images/screenshots/stockStake/stock_takes_list.png)
 
-**Displayed Details**
-* Name : The registered name of the stock take.
-* Completed : Completion indicator for stock take.
-* Date Created
+The following features are available on this page:
 
+•	Search: you can search for a stock take by its name and filter the stock takes by a start and end date of when they were created.
+
+•	Entries: selecting a stock take and clicking the Entries button will open the page showing all the entries (slots) for the stock take.
+
+•	Valuations: selecting a stock take and clicking the Valuations button will take you to the Stock Valuations page that shows all the valuations 
+        downloaded from the ERP system. For example, when using D365 as an ERP system the valuations will be the lines on the Physical Inventory Order. 
+        These will initially contain the item numbers and expected quantity of each item. These will be updated by NStock throughout the stock take 
+        process as each entry (slot) has been counted. At the end od the stock take process, the valuations will be uploaded back to the ERP system.
+
+•	Assignments: some warehouses may not have slots. Such stock takes are not slot based, but product based. For example this to a retail stores. For 
+        Stock Takes that are based on Products we cannot rely on slots because they do not exist. For such stores or warehouses, the store may be split 
+        into only zones, aisles, and perhaps bays. The supervisor may still want to allocate operators to certain areas of the store to keep track of 
+        which areas are counted by whom. Selecting a Stock Takes and clicking on the Assignments button allows you to view and manage the areas (location 
+        groups) an operator is assigned to. 
+
+•	Download: clicking the Download button on one of the Stock Takes will allow you to download the Stock Valuations for the stock take from the ERP 
+        system.
+
+•	Source: clicking the Source button on one of the Stock Takes allows you to upload the Stock Valuations back to the source system i.e. the ERP 
+        system. This button is only available once the stock take has been marked as completed.
+
+•	Edit: clicking the Edit button allows you to change the properties of a stock take.
+
+•	Delete: deletes the Stock Take from the system which includes all entries and valuations for the stock take.
+
+•	Stock Take Properties: 
+o	Name: this is a user chosen name to identify the stock take. 
+o	Completed: shows the date and time of when the stock take was completed, if it is completed.
+o	Created: shows the date and time of when the stock take was created.
+o	Source Document: this is the document number on the source system (ERP) which will be updated with the stock valuations once the stock take has 
+        been completed. For example, 
 
 ## Create 
 
