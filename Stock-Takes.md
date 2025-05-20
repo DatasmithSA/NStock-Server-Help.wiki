@@ -63,16 +63,11 @@ The following features are available on this page:
 
 •	Delete: deletes the Stock Take from the system which includes all entries and valuations for the stock take.
 
-•	Stock Take Properties: 
-o	Name: this is a user chosen name to identify the stock take. 
-o	Completed: shows the date and time of when the stock take was completed, if it is completed.
-o	Created: shows the date and time of when the stock take was created.
-o	Source Document: this is the document number on the source system (ERP) which will be updated with the stock valuations once the stock take has 
-        been completed. For example, 
 
-## Create 
 
-Click button to display the create dialog.
+##   CREATING A STOCK TAKE
+
+From the Stock Takes page in NStock click the Create button.
 
 ![](images/buttons/create_button.png)
 
@@ -80,9 +75,25 @@ This dialog will display the required fields for a Stock Take.
 
 ![](images/screenshots/stockStake/create_stock_stake.png)
 
-**Details**
-* Name 
-* Completed
+•    Name: the default prepopulated name is the current date and time. However, the name can be changed to any value to identify the stock take.
+
+•    Offline: whether the stock take process on the mobile app will be counted offline i.e. the entries are downloaded to the device and only uploaded 
+     back when the operator is finished counting the entries that have been downloaded on the device. Unchecking this option will make the mobile app 
+     post every count back to the server on the fly as opposed to downloading and uploading entries in batches.
+
+•    System Driven: this setting only applies to stock takes that are being done offline. Enabling this setting requires stock take entries to be 
+     assigned to operators from the server (website) instead of allowing operators to assign entries to themselves from the mobile app.
+
+•    Slots Based: indicates that the warehouse does have slots and therefore the stock take will be prepopulated with entries. Each entry will correspond 
+     to a slot in the warehouse. This option should be left unchecked if there are no slots in the warehouse e.g. in a retail store for example. In such 
+     a case the stock take will be product based, meaning that we will only be counting products without knowing any specific slots of where the products 
+     are stored. When this option is left unchecked, the stock take entries will not be created when creating the stock take. Instead, the stock take 
+     entries will be created by the mobile app during the count i.e. the mobile app will not be downloading and updating entries, but rather creating 
+     entries. However, area assignments will be created for the stock take which will be a list of operators. Each operator will then need to be assigned 
+     to an area inside the store/warehouse.
+
+Once you click OK the system will create the Stock Take which may may take a few seconds.
+
 
 **Buttons**
 * Ok Button     : Save new stock take details.
