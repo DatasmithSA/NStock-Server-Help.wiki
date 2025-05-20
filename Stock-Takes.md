@@ -163,7 +163,8 @@ When using either method, you will be presented with a drop down of all operator
         o   Counted: the date and time of when the entry quantity has been finalized i.e. when two of the three counts matched.
 
 
-* Valuations Button: This button will redirect the user to the [Valuations](Stock-Take-Valuations)  page, which will show all related records for selected device
+* Valuations Button: After the Stock Valuations have been downloaded, they can be viewed by selecting the Stock Take from the grid and clicking the Valuation button.
+
 
 ![](images/screenshots/stockStake/stock_valuation.png)
 
