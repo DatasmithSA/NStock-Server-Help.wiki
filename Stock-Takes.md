@@ -119,9 +119,9 @@ The Stock Take Entries can be viewed and managed by selecting the Stock Take fro
 
 #	Assigning entries to operators: 
 
-     ![](images/screenshots/stockStake/assign_operator_sign.png)
+![](images/screenshots/stockStake/assign_operator_sign.png)
 
-     ![](images/screenshots/stockStake/assign_operator_stock_take.png)
+![](images/screenshots/stockStake/assign_operator_stock_take.png)
 
 
    o	System Driven: for a System Driven Stock Take, the entries will need to be assigned to operators for those locations to be counted by specific 
