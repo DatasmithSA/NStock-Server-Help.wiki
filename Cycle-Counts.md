@@ -37,13 +37,19 @@ This screen displays the lists of cycle counts.
    •	Aisle: the aisle that you’d like to set as a boundary for slots to be included in the cycle count.
 
    •	Bay: the bay that you’d like to set as a boundary for slots to be included in the cycle count.
+
    • 	Bin: the bin that you’d like to set as a boundary for slots to be included in the cycle count. 
+
    •	Level: the bay that you’d like to set as a boundary for slots to be included in the cycle count.
+
    •	Product: the barcode or item number of the product you’d like to use as a boundary i.e. only slots with products of that item number/barcode will 
         be included in the cycle count.
+
    •	Product Category: the category of products to include in the boundary i.e. only slots with products of that category will be included in the 
         cycle count.
+
    •	Entries: selecting a cycle count and clicking the Entries screen will open cycle count entries page.
+
    •	Variances: selecting a cycle count and clicking the Variances screen will open the cycle count variances page.
 
 
