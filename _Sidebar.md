@@ -42,3 +42,4 @@
   - [Replenishment](Replenishment)
   - [Cycle Counts](Cycle-Counts)
   - [Stock Takes](Stock-Takes)
+  - [Loading](Loading)
