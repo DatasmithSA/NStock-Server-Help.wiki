@@ -6,6 +6,21 @@ This screen displays the lists of cycle counts.
 
 ![](images/screenshots/cycleCounts/cycle_count_list.png)
 
+•	Name: the name of the cycle count.
+•	Created: the date when it was created. 
+•	Completed: the date and time of when it was completed.
+•	Entries: the number of entries on the cycle count i.e. the number of slots.
+•	Variances: the number of variances that were created i.e. where the expected pallet was not there and a pallet movement occurred.
+•	Offline: whether the offline option was used.
+•	Zone: the zone that it’s limited to in terms of the boundary for slots.
+•	Aisle: the aisle that it’s limited to in terms of the boundary for slots.
+•	Bay: the bay that it’s limited to in terms of the boundary for slots.
+•	Bin: the bin that it’s limited to in terms of the boundary for slots.
+•	Level: the level that it’s limited to in terms of the boundary for slots.
+•	Product: the product that it’s limited to in terms of the boundary for slots.
+•	Product Category: the product category that it’s limited to in terms of the boundary for slots.
+
+
 # Create (Cycle Count)
 
 ![](images/buttons/create_button.png)
