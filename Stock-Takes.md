@@ -92,7 +92,7 @@ This dialog will display the required fields for a Stock Take.
      entries. However, area assignments will be created for the stock take which will be a list of operators. Each operator will then need to be assigned 
      to an area inside the store/warehouse.
 
-Once you click OK the system will create the Stock Take which may may take a few seconds.
+Once you click OK the system will create the Stock Take which may take a few seconds.
 
 
 **Buttons**
@@ -118,6 +118,12 @@ The Stock Take Entries can be viewed and managed by selecting the Stock Take fro
     o	Entries can also be filtered based on the Zone, Aisle, Bay, Bin and Level that they are located in.
 
 #	Assigning entries to operators: 
+
+     ![](images/screenshots/stockStake/assign_operator_sign.png)
+
+     ![](images/screenshots/stockStake/assign_operator_stock_take.png)
+
+
    o	System Driven: for a System Driven Stock Take, the entries will need to be assigned to operators for those locations to be counted by specific 
         operators. Individual entries or all filtered entries can be assigned to an operator. An individual entry can be assigned by clicking the Assign 
         button, selecting the operator and clicking OK. Multiple entries can be assigned by clicking the Assign All button which will assign all entries 
@@ -126,7 +132,7 @@ The Stock Take Entries can be viewed and managed by selecting the Stock Take fro
 When using either method, you will be presented with a drop down of all operators in the Site. Select and operator and click OK to assign the entry/entries to the operator.
  
    o	User Driven: If the System Driven option on the Stock Take is disabled, you will not need to assign entries to the operator because the process 
-        will be user driven i.e. the operator will chose which aisle in which zone they want to count. 
+        will be user driven i.e. the operator will choose which aisle in which zone they want to count. 
    o	Online: if the Offline option on the Stock Take is disabled, then the assignment of entries is not needed at all. Operators will instead just 
         count whatever locations they want in any order and confirmation of counts will be sent from the mobile app to the server in real-time. The 
         server will check and control which slots have already been counted and by which operator. Hence there will never be a case where an operator 
@@ -138,7 +144,7 @@ When using either method, you will be presented with a drop down of all operator
         take on the mobile app. Marking an entry as empty indicates that the quantity is 0 and no item details exist for us to know what products are 
         stored in these locations.
 
- •	Reset: entries that have been counted can also be reset  in the same fashion. Resetting an entry clears all the item details and quantities for 
+ •	Reset: entries that have been counted can also be reset in the same fashion. Resetting an entry clears all the item details and quantities for 
         the entry/slot thereby allowing you to recount it.
 
  •	Delete: deleting an entry will permanently delete the entry from the stock take.
