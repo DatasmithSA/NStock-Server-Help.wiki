@@ -53,7 +53,7 @@ This screen displays the lists of cycle counts.
    •	Variances: selecting a cycle count and clicking the Variances screen will open the cycle count variances page.
 
 
-* Edit
+# Edit
 
 You can also edit cycle count after creating it.
 
