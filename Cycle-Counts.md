@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-8 About Cycle Count :
+# About Cycle Count :
 
 Although the cycle count process may seem similar to a stock take, there are a few notable differences: 
 
