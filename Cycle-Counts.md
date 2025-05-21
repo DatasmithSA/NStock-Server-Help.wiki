@@ -29,8 +29,9 @@ This screen displays the lists of cycle counts.
 
 ![](images/screenshots/cycleCounts/create_cycle_count_2.png)
 
-   •	Name: the name of the cycle count name. This field is defaulted to the current date, but it can be changed.
-   •	Zone: the zone that you’d like to set as a boundary for slots to be included in the cycle count.
+
+   •	 Name: the name of the cycle count name. This field is defaulted to the current date, but it can be changed.
+   •	 Zone: the zone that you’d like to set as a boundary for slots to be included in the cycle count.
    •	Aisle: the aisle that you’d like to set as a boundary for slots to be included in the cycle count.
    •	Bay: the bay that you’d like to set as a boundary for slots to be included in the cycle count.
    • 	Bin: the bin that you’d like to set as a boundary for slots to be included in the cycle count. 
