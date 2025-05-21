@@ -68,9 +68,23 @@ You can also edit cycle count after creating it.
 
 # Variances
 
-* It shows list of variances.
+* The page allows you to review any variances (discrepancies) that occurred during the cycle count i.e. where the expected pallet was not found in the expected slot and the movement of pallets that occurred.
 
 ![](images/screenshots/cycleCounts/cycle_count_variance.png)
+
+  •	Location: the slot full name of where the variance occurred.
+
+  •	Expected Pallet: the pallet ID the system expects to be at the given location.
+
+  •	Actual Pallet: the actual pallet ID that the operator found at the given location.
+
+  •	Moved from Slot: if the expected and actual pallet ID did not match and a movement occurred, it field will show which slot the actual pallet was 
+        moved from into this slot.
+
+  •	Item: the item number of the expected product to be found at the slot.
+
+  •	Item Description: the description of the expected product to be found at the slot.
+
 
 # Create (variance)
 
