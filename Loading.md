@@ -50,6 +50,19 @@ This dialog will display the required fields for a new product.
 
 ![](images/screenshots/dialogs/create_products_dialog.png)
 
+## Load Validation Assignment Pallets
+
+When you select any load assignment it is showing Pallet button on top.
+ 
+![](images/screenshots/loading/loading_pallets.png)
+
+## Load Validation Assignment Lines
+
+When you select any load assignment it is showing Lines button on top.
+ 
+![](images/screenshots/loading/loading_pallets_line.png)
+
+
 **Details**
 * Shipment Number - The shipment number acquired from the source system
 * Order Number - This is the order number belonging to the collection of lines assigned to this assignment.
