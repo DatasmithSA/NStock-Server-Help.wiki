@@ -50,6 +50,12 @@ This dialog will display the required fields for creating load assignment.
 
 ![](images/screenshots/loading/create_loading.png)
 
+**Details**
+* Shipment Number - The shipment number acquired from the source system
+* Order Number - This is the order number belonging to the collection of lines assigned to this assignment.
+* Shipment Date - The shipment date acquired from the source system
+
+
 ## Load Validation Assignment Pallets
 
 When you select any load assignment it is showing Pallet button on top.
@@ -84,10 +90,6 @@ This dialog will display the required fields for creating load assignment pallet
 ![](images/screenshots/loading/loading_pallet_lines_Create.png)
 
 
-**Details**
-* Shipment Number - The shipment number acquired from the source system
-* Order Number - This is the order number belonging to the collection of lines assigned to this assignment.
-* Shipment Date - The shipment date acquired from the source system
 
 **Buttons**
 * Ok Button     : Save new assignment.
