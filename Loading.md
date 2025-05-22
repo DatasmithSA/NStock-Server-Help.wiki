@@ -65,7 +65,9 @@ When you select any load assignment it is showing Lines button on top.
 
 ## Load Validation Assignment Pallets
 
-When you select any load assignment it is showing Pallet button on top.
+When clicking on an assignment, you can then click on the Pallets screen to be able to see all the pallets that have been created. At the beginning of the process there will be no pallets since they will be created on the mobile app where operators will group items onto pallets. 
+
+The next step from here is for the load validation process to be completed on the mobile app.
  
 ![](images/screenshots/loading/loading_pallets.png)
 
@@ -82,8 +84,8 @@ This dialog will display the required fields for creating load assignment pallet
 
 ## Load Validation Assignment Pallet Lines
 
-When you select any load assignment pallet it is showing Lines button on top.
- 
+Selecting the pallet and clicking the Lines button will open show the items that have been added to the pallet.
+
 ![](images/screenshots/loading/loading_pallets_line.png)
 
 ## Create (Load Assignment Pallet Lines)
