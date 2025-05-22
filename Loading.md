@@ -40,15 +40,15 @@ This screen displays the lists of loading assignments acquired from the source s
 * The next step from here is for the load validation process to be completed on the mobile app.
 
 
-## Create 
+## Create (Load Assignment)
 
-Click button to display the create dialog.
+Click button to create Load Assignment.
 
 ![](images/buttons/create_button.png)
 
-This dialog will display the required fields for a new product.
+This dialog will display the required fields for creating load assignment.
 
-![](images/screenshots/dialogs/create_products_dialog.png)
+![](images/screenshots/loading/create_loading.png)
 
 ## Load Validation Assignment Pallets
 
