@@ -158,5 +158,5 @@ The reports will display the following:
 
 ![](images/buttons/download.png)
 
-This button will request request a list of pending assignments from the source system
+This button will request a list of pending assignments from the source system
 
