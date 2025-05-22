@@ -5,7 +5,7 @@
 
 This screen displays the lists of Sales Orders.
 
-![](images/screenshots/sales_order/sales_order_list.png)
+![](images/screenshots/sales_order/sales_order_list_new.png)
 
 # Create
 
