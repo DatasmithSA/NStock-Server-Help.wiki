@@ -16,7 +16,7 @@ First you need to create wave.
 
 * It is showing picking assignment lists. 
 
-![](images/screenshots/picking/picking_assignments.png)
+![](images/screenshots/picking/pick_assignment_list.png)
 
 * Pick assignment details
 
