@@ -154,6 +154,34 @@ You can also edit cycle count after creating it.
 
 ![](images/screenshots/cycleCounts/cycle_count_entries_Variance_btn.png)
 
+# Entries
+
+This page allows you to view entries for a cycle count and assign them to operators to completed.
+
+![](images/screenshots/cycleCounts/cycle_count_entries.png)
+
+    •	 Location: the slot full name where the entry needs to be counted.
+    •	 Assigned: the operator that the entry is assigned to.
+    • 	 Expected Pallet: the pallet ID the system expects to be at the given location.
+    •	 Actual Pallet: the actual pallet ID that the operator found at the given location.
+    •	 Moved from Slot: if the expected and actual pallet ID did not match and a movement occurred, it field will show which slot the actual pallet was 
+         moved from into this slot.
+    •  	 Slot Empty: whether the operator recorded this slot as been empty i.e. having no pallet.
+    •	 Barcode: the barcode of the expected product to be found at the slot.
+    •	 Item: the item number of the expected product to be found at the slot.
+    •	 Item Description: the description of the expected product to be found at the slot.
+    •	 UOM: the unit of measure of the expected product to be found at the slot.
+    •	 Act Qty: the actual quantity that the operator recorded of the product found at the slot.
+    •	 Completed: the operator that performed the count at the slot.
+    •	 Assign All: you can filter the entries in the grid by searching for something specific or entering a an area in the warehouse by entering he 
+         zone, aisle bay or bin. Using the Assign All button you can assign all the filtered entries to a selected operator.
+    •	 Assign: an individual entry can also be assigned by clicking the Assign button on the row in the grid.
+
+
+
+
+
+
 
 # Variances
 
