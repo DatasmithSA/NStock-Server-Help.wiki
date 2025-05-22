@@ -56,11 +56,32 @@ When you select any load assignment it is showing Pallet button on top.
  
 ![](images/screenshots/loading/loading_pallets.png)
 
-## Load Validation Assignment Lines
 
-When you select any load assignment it is showing Lines button on top.
+## Create (Load Assignment Pallet)
+
+Click button to create Load Assignment Pallet.
+
+![](images/buttons/create_button.png)
+
+This dialog will display the required fields for creating load assignment pallet.
+
+![](images/screenshots/loading/create_loading_pallet.png)
+
+## Load Validation Assignment Pallet Lines
+
+When you select any load assignment pallet it is showing Lines button on top.
  
 ![](images/screenshots/loading/loading_pallets_line.png)
+
+## Create (Load Assignment Pallet Lines)
+
+Click button to create Load Assignment Pallet Lines.
+
+![](images/buttons/create_button.png)
+
+This dialog will display the required fields for creating load assignment pallet lines.
+
+![](images/screenshots/loading/loading_pallet_lines_Create.png)
 
 
 **Details**
