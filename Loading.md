@@ -82,9 +82,15 @@ This dialog will display the required fields for creating load assignment pallet
 
 ![](images/screenshots/loading/create_loading_pallet.png)
 
+* Viewing the pallets for the assignment you will see that the pallet has been loaded.
+
+* Once all of the pallets for the assignment have been loaded, the assignment will be flagged as loaded.
+
+
 ## Load Validation Assignment Pallet Lines
 
-Selecting the pallet and clicking the Lines button will open show the items that have been added to the pallet.
+* Selecting the pallet and clicking the Lines button will open show the items that have been added to the pallet.
+
 
 ![](images/screenshots/loading/loading_pallets_line.png)
 
@@ -97,6 +103,21 @@ Click button to create Load Assignment Pallet Lines.
 This dialog will display the required fields for creating load assignment pallet lines.
 
 ![](images/screenshots/loading/loading_pallet_lines_Create.png)
+
+
+## Sending load to delivery system
+
+![](images/screenshots/loading/loading_list_deliver.png)
+
+* The final step in the process after completing the loading is to send the load to the delivery system. This can be done by clicking the Delivery button 
+  on a specific load assignment in the grid.
+
+![](images/screenshots/loading/load_to_delivery_system.png)
+
+* A trip number is required as well as a vehicle registration number in order for the delivery system to know which trip to allocate the load to and on 
+  which vehicle. 
+
+
 
 
 
