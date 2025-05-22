@@ -6,7 +6,7 @@ The data has to be acquired from the source system and sent back once it has bee
 1. Downloading Shipments into Load Assignments. 
    -> Download the Load assignments by clicking the download button 
 
-![](images/screenshots/loading/download_load_assignment.png)
+![](images/screenshots/loading/download_loading.png)
 
 2. Doing the load validation on the mobile app 
    -> Complete the selected Load Assignment on the mobile application by entering the selected shipment number and provide the validation details
