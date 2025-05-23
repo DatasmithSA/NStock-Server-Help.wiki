@@ -6,7 +6,7 @@
 
 * Showing replenishment assignment
 
-![](images/screenshots/replenishment/replenishment_assignment.png)
+![](images/screenshots/replenishment/replenishment_list_new.png)
 
 *  You can edit replenishment assignment
 
