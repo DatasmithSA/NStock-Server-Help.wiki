@@ -14,6 +14,22 @@ First you need to create wave.
 
 ![](images/screenshots/wave/picking_process_open_from.png)
 
+3 Bulk Picking
+
+Bulk pick is the movement of a full pallet to the dispatch area for items on sales orders that have a quantity greater than or equal the quantity of an entire pallet. 
+  •	Rules: the following rule/s will be used to determine which pallets will be taken to the dispatch area and which will be taken to the pick face.
+        o	A full pallet for letdown will be directed to the designated delivery location dispatch lane.
+        o	The remaining case quantity requirement will be directed to the assigned pick slot.
+  •	Example:
+       o	Order qty = 200
+       o	Pallet qty 75
+       o	The calculation is 200 /75 = 2.6 to the fine pick qty for that order.
+       o	The replenishment will allocate 2 pallets to the loading staging area and adds the remainder (0.666666666666667 *75= 50) to the pick 
+                quantity. The bulk replenishment consolidates all the full pallet products qty to move them the load staging area grouped by item split 
+                by order.
+A bulk pick task is created for each pallet that needs to be moved a from bulk slot to a pick face.
+
+
 * It is showing picking assignment lists. 
 
 ![](images/screenshots/picking/pick_assignment_list.png)
