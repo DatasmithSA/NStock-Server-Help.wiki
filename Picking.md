@@ -14,7 +14,7 @@ First you need to create wave.
 
 ![](images/screenshots/wave/picking_process_open_from.png)
 
-3 Bulk Picking
+# Bulk Picking
 
 Bulk pick is the movement of a full pallet to the dispatch area for items on sales orders that have a quantity greater than or equal the quantity of an entire pallet. 
   •	Rules: the following rule/s will be used to determine which pallets will be taken to the dispatch area and which will be taken to the pick face.
