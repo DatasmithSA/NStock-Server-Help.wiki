@@ -31,6 +31,11 @@ Bulk pick is the movement of a full pallet to the dispatch area for items on sal
 
 A bulk pick task is created for each pallet that needs to be moved a from bulk slot to a pick face.
 
+# Fine Pick Assignment
+
+The system will create picking assignments for items with quantities that are less than entire pallets. These items will be picked from the pick faces. The items on the order will be grouped into an assignment. One or more picking assignments will be created for each sales order with multiple line items per assignment. N.B. There will be one picking assignment per zone in the warehouse i.e. if a sales order has items that are stored in three different zones in the warehouse (dry, chilled and frozen) then there will be three picking assignments created for the sales order. However, each picking assignment will only contain items for one specific order. This is known as pick to order. 
+
+Each picking assignment will be completed assigned and completed by one operator by going to each slot mentioned on the line item and picking the required quantity for the item from the slot. Once an order has been full picked (via fine or bulk pick) the status of the sales order needs to be set to Completed if all the picking assignments and tasks are completed.
 
 * It is showing picking assignment lists. 
 
