@@ -1,7 +1,7 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
 
-## Routeconfig
+## Route Configs
 
 * The Route Configurations page allows you to create route settings based on the number of routes that can typically run in a day in the warehouse. The number of routes largely depends on the number of vehicles that each warehouse uses to perform deliveries to customers. These route configurations are not to be confused with routes that run on a daily basis. The names of the routes and the settings applied in these configurations will be used to create route instances on a daily basis. N.B. the Wave Configurations are created once off and edited seldomly.
 
