@@ -1,7 +1,7 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
 
-## Delivery Location
+## Delivery Locations
 
 * This page allows you to view and manage a master list of locations that the warehouse delivers to. Locations can also be synonymous with customers. When receiving a sales order through the Import API, these locations will be first point of call that the system will to determine the route configuration that the customer belongs to and the wave configuration that the route configuration belongs to. It will then link the route and wave configuration to the sales order header record. In this way it will be easy for the system to filter on the wave and route of the sales orders when creating a wave and route instances.
 
