@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## List (Data)
+## Sites
 
 This screen displays the lists of sites registered to the website
 
