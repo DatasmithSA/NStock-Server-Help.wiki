@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## User Action
+## User Actions
 
 This screen displays the lists of user actions
 
