@@ -1,10 +1,10 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## List (Data)
+## User Action
 
 This screen displays the lists of user actions
 
-![](images/screenshots/user_actions.png)
+![](images/screenshots/user_action_new.png)
 
 **Displayed Details**
 * Function : The action performed.
