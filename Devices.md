@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## List (Data)
+## Devices
 
 This screen displays the lists of devices registered on the system.
 
