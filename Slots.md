@@ -3,6 +3,8 @@
 
 ## Slots
 
+* The Slots Manager menu option can be used to manage all Slots across the entire warehouse, regardless of the zone, aisle or bay. As mentioned above, each slot is made of the following location groupings: Zone, Aisle, Bay, Bin and Level (optional i.e. only required if working in a vertical warehouse that has vertical racks). Furthermore, it manages the inventory in each slot showing you the products in each slot and pallet that is in the slot.
+
 This screen displays the lists of slots.
 
 ![](images/screenshots/slot/slots_list.png)
