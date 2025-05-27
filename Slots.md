@@ -1,7 +1,7 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
 
-## List (Slots)
+## Slots
 
 This screen displays the lists of slots.
 
