@@ -29,11 +29,6 @@
   - [Operators](Device-Operators) 
   - [Devices](Devices)  
   - [Products](Products) 
-* Warehouse
-  - [Loading](Loading)
-  >   - [Lines](Load-Assignment-Lines)
-  >   - [Pallets](Load-Assignment-Pallets)
-  > >   - [Lines](Load-Assignment-Pallet-Lines)
 * Business Data
   - [Wave Monitor](Wave-Monitor)
   - [Sales Orders](Sales-Orders)
