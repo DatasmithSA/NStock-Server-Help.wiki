@@ -1,10 +1,14 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## List (Data)
+## Users
+
+* Users in the system are the users accessing the NStock website. 
 
 This screen displays the lists of users registered to the website
 
 ![](images/screenshots/users.png)
+
+* Every user needs to be assigned access to one or more sites.
 
 **Displayed Details**
 * User name
