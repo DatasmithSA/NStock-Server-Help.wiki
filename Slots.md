@@ -35,6 +35,8 @@ This screen displays the lists of slots.
 
 # Search
 
+* : the slots can be searched by entering the zone, aisle, bay, bin and level as well as entering anything into the Search text box which searches across all properties of a slot.
+
 ![](images/buttons/search.png)
 
 ![](images/screenshots/slot/slot_search.png)
@@ -55,6 +57,8 @@ This screen displays the lists of slots.
 ![](images/screenshots/slot/generate_Slot.png)
 
 # Import
+
+* due to a warehouse containing so many slots, creating them manually on the website individually can prove to be a cumbersome task. The import function can be used to import the slots from a CSV file with a predefined format. Clicking the Import button will allow you to select the CSV file to import. Upon clicking OK the import process will begin on a background job on RabbitMQ to read the file and begin importing all the slots. N.B. leaving the Check Digits empty for a slot will cause NStock to generate a random number to set as the Check Digits. The length of the check digits can be configured on the NStock import service’s application settings.
 
 ![](images/screenshots/slot/import_slot.png)
 
