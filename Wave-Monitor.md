@@ -171,12 +171,12 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 
   •	Edit: use this button to edit the fields for the line.
 
-# Pick Assignment Sales Order
+# Pick Assignment for selected Sales Order
 
 ![](images/screenshots/wave/pick_assignment_sales_order.png)
 
 
-# Replenishment Assignment Sales Order
+# Replenishment Assignment for selected Sales Order
 
 
 ![](images/screenshots/wave/replenishment_assignment_sales_order.png)
