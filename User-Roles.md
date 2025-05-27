@@ -10,3 +10,8 @@ This screen displays the lists of User Roles.
 ![](images/screenshots/user_role.png)
 
 The Right only has a name and description, and the system will use these names in the code to govern what users can access. Therefore, the rights management should only be handled by the developers and system administrators and they are created once off when the system is first configured on a server.
+
+
+![](images/screenshots/edit_user_rights.png)
+
+
