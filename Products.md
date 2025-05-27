@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## List (Data)
+## Products
 
 This screen displays the lists of products acquired from the WMS which will be used on the device for barcode validation and details request
 
