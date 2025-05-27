@@ -31,7 +31,9 @@ Click button to display the create dialog.
 
 This dialog will display the required fields for a website user.
 
-![](images/screenshots/dialogs/user_create.png)
+![](images/screenshots/create_user_1.png)
+
+![](images/screenshots/create_user_2.png)
 
 **User Details**
 * Username      : Login name for user.
