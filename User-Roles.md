@@ -3,15 +3,15 @@
 
 ## User Roles
 
-Rights are the features available on the system which the system uses to govern what users can and cannot do on the system. They are global to the system and not site specific.
+User Roles are used to group user rights in order to assign a group of rights to a given user. These should be created and managed by a system administrator when setting up the system. They are global to the system and not site specific.
 
 This screen displays the lists of User Roles.
 
 ![](images/screenshots/user_role.png)
 
-The Right only has a name and description, and the system will use these names in the code to govern what users can access. Therefore, the rights management should only be handled by the developers and system administrators and they are created once off when the system is first configured on a server.
+One or more Rights needs to be assigned to each Role which will be assigned to a User.
 
 
-![](images/screenshots/edit_user_rights.png)
+![](images/screenshots/create_user_role.png)
 
 
