@@ -6,7 +6,7 @@
 
 This screen displays the lists of users registered to the website
 
-![](images/screenshots/users.png)
+![](images/screenshots/user_new.png)
 
 * Every user needs to be assigned access to one or more sites.
 
