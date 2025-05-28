@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## Server Error
+## Server Errors
 
 * Any errors that happen on the server are logged into a Server Error log that can be accessed via Logs menu.
 
