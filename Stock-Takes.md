@@ -30,7 +30,7 @@ Summary of steps to complete a stock take:
 
 * On the Stock Takes page one will be able to see all Stock Takes that exist on the system for the warehouse.
 
-## List (Data)
+## Stock Takes
 
 This screen displays the lists of stock takes on the system.
 
