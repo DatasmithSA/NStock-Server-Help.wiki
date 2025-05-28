@@ -1,11 +1,11 @@
 ![](images/logo/ok-2.png)
 
-# About StockTake Process : 
+# About StockTakes Process : 
 The stock take process in a warehouse serves the purpose of counting all the stock in all the slots across the warehouse. Unlike the cycle count process, the stock take is performed without any information about what items or quantities exist in any slots i.e. it is a blind count allowing the operators to provide the item details are found in each slot and their quantities. Each slot is counted a minimum of two times, or three times if the first and second count do not match. 
 
 NStock provides a feature to compare expected quantities from the ERP system with actual quantities counted. The totals quantities for each item are stored in stock valuation records. The results can be posted back to the ERP system. Every slot being counted is referred to as a stock take entry. After each entry is counted and the quantity is finalized, the total quantity of that item is summed up across all slots (entries) in the warehouse and this total quantity is set on the stock valuation record. After all items have been counted the stock take is marked as completed and the stock valuations can be sent back to the ERP system.
 
-Summary of steps to complete a stock take:
+Summary of steps to complete a stock takes:
 
    •   Create a Stock Take on the NStock website. When using the Slots Based option, it will also create a stock take entry for each Slot setup on 
        NStock. If the Slots based option is disabled, the stock take entries will not be created upon creating the Stock Take.
