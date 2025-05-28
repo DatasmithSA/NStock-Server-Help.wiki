@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## Device Error
+## Device Errors
 
 * As mentioned above, errors are written into a log and be seen for any specific device or all devices. To see all device errors, the Device Errors page can be accessed from the logs menu.
 
