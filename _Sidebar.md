@@ -16,7 +16,6 @@
   - [Product Categories](Product-Categories)
   - [Wave Configs](Wave-Configs)
   - [Route Configs](Route-Configs)
-  - [Delivery Locations](Delivery-Locations)
 * Logs
   - [User Actions](User-Actions)
   - [Device Actions](Device-Actions)  
@@ -24,11 +23,12 @@
   - [Server Errors](Server-Errors)
 * Manage
   - [Slots](Slots)
+  - [Products](Products)
+  - [Delivery Locations](Delivery-Locations)
   - [Users](Website-Users)  
   - [Sites](Sites)
   - [Operators](Device-Operators) 
   - [Devices](Devices)  
-  - [Products](Products) 
 * Business Data
   - [Wave Monitor](Wave-Monitor)
   - [Sales Orders](Sales-Orders)
