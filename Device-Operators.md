@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## Operator
+## Operators
 
 This screen displays the lists of operators registered for use of the device
 
