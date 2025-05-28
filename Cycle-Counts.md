@@ -89,7 +89,7 @@ Although the cycle count process may seem similar to a stock take, there are a f
       list of variances for all cycle count entries can also be viewed on the website.
 
 
-## List (Cycle Counts)
+## Cycle Counts
 
 This screen displays the lists of cycle counts.
 
