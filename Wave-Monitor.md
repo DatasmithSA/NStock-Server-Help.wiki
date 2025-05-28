@@ -175,6 +175,15 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 
 ![](images/screenshots/wave/pick_assignment_sales_order.png)
 
+# Pick Lines for Assignment
+
+![](images/screenshots/wave/pick_line_assignment_.png)
+
+# Pick Batches for Assignment
+
+![](images/screenshots/wave/pick_assignment_batches.png)
+
+
 
 # Replenishment Assignment for selected Sales Order
 
