@@ -17,7 +17,7 @@ The data has to be acquired from the source system and sent back once it has bee
 5. Receiving from the delivery system.
    -> Once the Source system sends back the details the records will be updated.
 
-## List (Data)
+## Loading
 * When clicking on an assignment, you can then click on the Pallets screen to be able to see all the pallets that have been created. At the beginning of the process there will be no pallets since they will be created on the mobile app where operators will group items onto pallets. 
 
 This screen displays the lists of loading assignments acquired from the source system
