@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo/logo-small.png"></p>
 
-## Device Action
+## Device Actions
 
 * As mentioned above, device actions are written into a log and be seen for any specific device or all devices. The Device Actions menu page can be accessed from the logs menu.
 
