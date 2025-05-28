@@ -3,7 +3,7 @@
 # Process : 
 The Wave Configurations page allows you to create waves settings based on the number of waves that can typically run in a day in the warehouse. These are not to be confused with waves that run on a daily basis. The names of the waves and the settings applied in these configurations will be used to create wave instances on a daily basis. N.B. The Wave Configurations are created once off and edited seldomly.
 
-## Wave config
+## Wave configs
 
 This screen displays the lists of Wave config.
 
@@ -18,7 +18,7 @@ This screen displays the lists of Wave config.
    •	Delete: Delete the record.
 
 
-# Wave Route Config
+# Wave Route Configs
 
 ![](images/screenshots/wave_config/wave_route_config.png)
 
