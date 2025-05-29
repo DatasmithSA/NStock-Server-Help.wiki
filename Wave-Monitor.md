@@ -184,6 +184,16 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 ![](images/screenshots/wave/pick_assignment_batches.png)
 
 
+# Pick Exception for Assignment
+
+![](images/screenshots/wave/pick_exception_for_assignment.png)
+
+
+# Pick Container for Assignment
+
+![](images/screenshots/wave/pick_containers_for_assignment.png)
+
+
 
 # Replenishment Assignment for selected Sales Order
 
