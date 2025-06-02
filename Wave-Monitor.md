@@ -189,10 +189,16 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 
 # Pick Batches for Assignment
 
+* By selecting an assignment line and clicking on batches button it will open and display the Pick batches for assignment.
+
 ![](images/screenshots/wave/pick_assignment_batches.png)
 
 
 # Pick Exception for Assignment
+
+* By selecting an assignment line and clicking on exception button it will open and display the Pick Exception for assignment. 
+
+* It will display the mobile app exceptions. Ex : Short the sales order, close pick assignment in middle.
 
 ![](images/screenshots/wave/pick_exception_for_assignment.png)
 
