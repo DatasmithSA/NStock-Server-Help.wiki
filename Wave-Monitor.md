@@ -183,6 +183,8 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 
 # Pick Lines for Assignment
 
+* By selecting an assignment and clicking this button it will open and display the assignment lines for the selected assignment.
+
 ![](images/screenshots/wave/pick_line_assignment_.png)
 
 # Pick Batches for Assignment
