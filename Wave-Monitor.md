@@ -173,6 +173,12 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 
 # Pick Assignment for selected Sales Order
 
+* By selecting a sales order and clicking the pick assignments button it will open the and display the pick assignments for the selected order.
+
+* Items with a quantity of zero will not be included in the picking assignments since there is no stock to be picked.
+
+* Once the picking assignment for the order has been completed, it will change the status of the sales order to "Completed".
+
 ![](images/screenshots/wave/pick_assignment_sales_order.png)
 
 # Pick Lines for Assignment
