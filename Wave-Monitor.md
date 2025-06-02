@@ -198,12 +198,14 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 
 * By selecting an assignment line and clicking on exception button it will open and display the Pick Exception for assignment. 
 
-* It will display the mobile app exceptions. Ex : Short the sales order, close pick assignment in middle.
+* It will display the mobile app exceptions. Ex : Short Pick Assignment, close sales order without complete it.
 
 ![](images/screenshots/wave/pick_exception_for_assignment.png)
 
 
 # Pick Container for Assignment
+
+* By selecting pick assignment, it will show pick containers entry as per mobile app.
 
 ![](images/screenshots/wave/pick_containers_for_assignment.png)
 
@@ -211,6 +213,7 @@ Selecting a Sales Order and clicking the Items button will show you all the item
 
 # Replenishment Assignment for selected Sales Order
 
+* A replenishment assignment is created for each pallet that needs to be moved a bulk/reserve slot to a pick face.
 
 ![](images/screenshots/wave/replenishment_assignment_sales_order.png)
 
