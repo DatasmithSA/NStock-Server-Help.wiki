@@ -24,7 +24,12 @@ This screen displays the lists of device errors
 ![](images/buttons/view.png)
 
 This dialog will display the details for the selected device error.
-![](images/dialogs/device_error_view.png)
+
+![](images/screenshots/device_error/device_error_edit_1.png)
+
+![](images/screenshots/device_error/device_error_edit_1.png)
+
+
 **Device Error Details**
 * Date Created
 * Exception Message
