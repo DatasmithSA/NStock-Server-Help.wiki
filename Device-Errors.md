@@ -27,7 +27,16 @@ This dialog will display the details for the selected device error.
 
 ![](images/screenshots/device_error/device_error_edit_1.png)
 
-![](images/screenshots/device_error/device_error_edit_1.png)
+![](images/screenshots/device_error/device_error_edit_2.png)
+
+![](images/screenshots/device_error/device_error_edit_3.png)
+
+![](images/screenshots/device_error/device_error_edit_4.png)
+
+![](images/screenshots/device_error/device_error_edit_5.png)
+
+![](images/screenshots/device_error/device_error_edit_6.png)
+
 
 
 **Device Error Details**
